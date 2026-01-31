@@ -1,0 +1,33 @@
+.container{
+  border:2px solid red;
+  height:350px;
+  display:grid;
+  row-gap:4px;
+  column-gap:5px;
+  grid-template-columns:33% 33% 33%;
+  
+}
+.box{
+  border:2px solid green
+}
+#box-1{
+  grid-column-start: 1;
+  grid-column-end: 4;
+  
+
+}
+#box-2{
+  grid-column-start: 2;
+  grid-column-end: 4;
+  
+}
+#box-3{
+  grid-row:2/4;
+  grid-column: 2/4;
+  
+
+}
+#box-4{
+  grid-column: 1/4;
+  
+}

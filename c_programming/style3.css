@@ -1,0 +1,16 @@
+.demo{
+  background-color: black;
+  width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul{
+    list-style-type: none;
+    font-size: 30px;
+    display: flex;
+}
+li{
+    margin-right: 20px;
+}

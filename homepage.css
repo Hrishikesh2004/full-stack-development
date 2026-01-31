@@ -1,0 +1,35 @@
+
+.dropdown {
+    position: relative;
+}
+
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: #444;
+    list-style: none;
+    padding: 10px 0;
+    border-radius: 5px;
+    top: 30px;
+}
+
+.dropdown-menu li {
+    padding: 8px 20px;
+    width: 180px;
+}
+
+.dropdown-menu li a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+.dropdown-menu li a:hover {
+    color: #00e1ff;
+}
